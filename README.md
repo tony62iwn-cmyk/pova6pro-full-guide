@@ -2,7 +2,7 @@
 
 Everything for Tecno Pova 6 Pro (LI9) in one place: check phone, GSI, DSU test, glyph LED, back to stock.
 
-Made by Tony. Tested on Tecno Pova 6 Pro.
+Made by Tony (Sahil) (Sahil). Tested on Tecno Pova 6 Pro.
 
 ## Start here
 
@@ -41,7 +41,7 @@ Stock HiOS → Lunaris GSI (Jio incoming + fingerprint broke) → back to stock 
 
 That is why this guide exists. Learn from real test, not only theory.
 
-## More tools by Tony
+## More tools by Tony (Sahil)
 
 - Unlock bootloader (Tecno/Infinix): https://github.com/tony62iwn-cmyk/unlock-bootloader-guide
 - GSI image checker: https://github.com/tony62iwn-cmyk/gsi-image-checker

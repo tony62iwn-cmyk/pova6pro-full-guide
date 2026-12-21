@@ -40,3 +40,9 @@ Made by Tony. Tested on Tecno Pova 6 Pro.
 Stock HiOS → Lunaris GSI (Jio incoming + fingerprint broke) → back to stock by fastboot (both fixed) → root KernelSU → Glyph Control works → NothingOS DSU test failed boot, returned to HiOS safely.
 
 That is why this guide exists. Learn from real test, not only theory.
+
+## More tools by Tony
+
+- Unlock bootloader (Tecno/Infinix): https://github.com/tony62iwn-cmyk/unlock-bootloader-guide
+- GSI image checker: https://github.com/tony62iwn-cmyk/gsi-image-checker
+- Module checker: https://github.com/tony62iwn-cmyk/module-checker

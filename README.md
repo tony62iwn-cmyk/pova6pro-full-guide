@@ -2,7 +2,7 @@
 
 Everything for Tecno Pova 6 Pro (LI9) in one place: check phone, GSI, DSU test, glyph LED, back to stock.
 
-Made by Tony (Sahil) (Sahil). Tested on Tecno Pova 6 Pro.
+Made by Tony (Sahil). Tested on Tecno Pova 6 Pro.
 
 ## Start here
 

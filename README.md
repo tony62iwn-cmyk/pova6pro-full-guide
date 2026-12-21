@@ -46,3 +46,14 @@ That is why this guide exists. Learn from real test, not only theory.
 - Unlock bootloader (Tecno/Infinix): https://github.com/tony62iwn-cmyk/unlock-bootloader-guide
 - GSI image checker: https://github.com/tony62iwn-cmyk/gsi-image-checker
 - Module checker: https://github.com/tony62iwn-cmyk/module-checker
+- Safe debloat: https://github.com/tony62iwn-cmyk/safe-debloat
+- Backup partitions: https://github.com/tony62iwn-cmyk/backup-partitions
+- Root guide KernelSU: https://github.com/tony62iwn-cmyk/root-guide-kernelsu
+- VoLTE GSI guide: https://github.com/tony62iwn-cmyk/volte-gsi-guide
+- Battery health checker: https://github.com/tony62iwn-cmyk/battery-health-checker
+- ADB wireless helper: https://github.com/tony62iwn-cmyk/adb-wireless-helper
+- APK backup restore: https://github.com/tony62iwn-cmyk/apk-backup-restore
+- Fastboot command helper: https://github.com/tony62iwn-cmyk/fastboot-command-helper
+- Recovery flash guide: https://github.com/tony62iwn-cmyk/recovery-flash-guide
+- OTA update safety guide: https://github.com/tony62iwn-cmyk/ota-update-safety-guide
+- Phone cleanup script: https://github.com/tony62iwn-cmyk/phone-cleanup-script
